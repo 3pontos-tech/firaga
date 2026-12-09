@@ -54,7 +54,7 @@
                         LinkedIn
                     </a>
                     <a
-                        href="https://www.instagram.com/firece.oficial/"
+                        href="https://www.instagram.com/firecompany.oficial/"
                         target="_blank"
                         class="text-text-medium hover:text-text-high flex items-center gap-2 text-xs transition-colors"
                     >
